@@ -1,0 +1,165 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Ice cream sales website</title>
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+      color: #212529;
+      margin: 0;
+      padding: 0;
+    }
+    
+     @keyframes slide {
+        0% { transform:translateX(0); }
+        20% { transform:translateX(0); }
+        25% { transform:translateX(-100%); }
+        45% { transform:translateX(-100%); }
+        50% { transform:translateX(-200%); }
+        70% { transform:translateX(-200%); }
+        75% { transform:translateX(-300%); }
+        95% { transform:translateX(-300%); }
+        100% { transform:translateX(0); }
+      }
+     .slider {
+        position:absolute;
+        width:100%;
+        height:100%;
+        display:flex;
+        animation:slide 8s infinite linear;
+        z-index:-2;
+      }
+     .slider img {
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        flex-shrink:0;
+      }
+    
+     header {
+      padding: 1.5rem 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: black;
+      border-bottom: 1px solid #333;
+    }
+     .logo {
+      height: 50px;
+      width: auto;
+    }
+     nav ul {
+      display: flex;
+      list-style: none;
+      gap: 3rem;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.5rem;
+      font-weight: 500;
+      padding: 0.5rem 0;
+    }
+     nav a:hover {
+      color: #00FFFF;
+    }
+    .store{
+       color:#E051A0 ;
+      text-shadow: 0 10px 30px rgba(114, 255, 92, 0.4);
+    }
+    
+
+    .hero {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100vh;
+      padding: 15rem 5rem;
+      color: white;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+      z-index: -1;
+    }
+
+    .hero h1 {
+      font-size: 5rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      letter-spacing: 8px;
+      
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 900px;
+      margin-bottom: 2rem;
+    }
+    
+
+    .btn {
+      padding: 1.5rem 2rem;
+      background-color:#E051A0 ;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all ease 0.15s;
+       z-index:1;
+        margin-top:20px;
+      
+    }
+
+    .btn:hover {
+      background-color: #cc2952;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://i.postimg.cc/V60X9cgT/Get-The-Best-Logo-For-Ice-Cream-Business-Ice-Cream-Brand-Logo-Ice-Cream-Logo-PNG.jpg" alt="barbing Website Logo" class="logo">
+    
+    <nav>
+      <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">SERVICES</a></li>
+        <li><a href="#">CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <div class="hero">
+     <div class="slider">
+        <img src="https://i.postimg.cc/KvDvHssr/beautifully-styled-ice-cream-cone-with-two-scoops-of-pastel-colored-ice-cream.jpg" alt="ice cream image 1">
+        <img src="https://i.postimg.cc/7PQNTmNt/Vanilla-ice-cream-scoops-with-nuts-and-vanilla-beans-in-a-glass-bowl-with-a-spoon.jpg" alt="ice cream image 2">
+        <img src="https://i.postimg.cc/xj7Kdq0K/download-(1).jpg" alt="ice cream image 3">
+        <img src="https://i.postimg.cc/fLP0kghM/I-m-like-ice-cream.jpg" alt="ice cream image 4">
+      </div>
+    
+    <h1>Supreme ice cream<span class="store"> Store</span> </h1>
+    <p>Scoop Up Some Sweetness!...</p>
+    <button class="btn">Order Now</button>
+  </div>
+
+</body>
+</html>
